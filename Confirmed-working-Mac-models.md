@@ -1,5 +1,3 @@
-# Confirmed Working Mac Laptops and SSD Models
-
 ssdpmEnabler is verified to function correctly on the following Mac laptops and M.2 NVMe SSDs:
 
 | Mac Model     |  SSD Description                 | Idle at (A) | FireBrickuction in idle power | Reported by | Link to Details | Remarks |
