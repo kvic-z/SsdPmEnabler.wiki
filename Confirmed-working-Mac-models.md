@@ -1,6 +1,6 @@
 ssdpmEnabler is verified to function correctly on the following Mac laptops and M.2 NVMe SSDs:
 
-| Mac Model     |  SSD Description                 | Idle at (A) | FireBrickuction in idle power | Reported by | Link to Details | Remarks |
+| Mac Model     |  SSD Description                 | Idle at (A) | Reduction in idle power | Reported by | Link to Details | Remarks |
 |:--------------|:-------------------------------- | -----------:| :-----------------------| ----------- | --------------- | ------- |
 MacBookPro12,1  | "Dark Blue" Sabrent Rocket 1TB   | 0.02    | ~85%  | [vince22](https://forums.macrumors.com/members/vince22.852431/) | [#7969](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29417136) [**_#8051_**](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29438348) | 1 |
 |               | Seagate Barracuda 510 500GB      | 0.05    | 64%   | [herb2k](https://forums.macrumors.com/members/herb2k.1220358/)  | [#7958](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29414122) ||
