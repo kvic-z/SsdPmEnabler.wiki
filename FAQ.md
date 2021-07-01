@@ -18,3 +18,15 @@ sudo pmset -a standbydelaylow 1500
 ````
 
 1500 in seconds means 25mins. The above two lines tell your Mac to enter Hibernation/Standby after sleeping for 25mins regardless of levels of remaining battery charge. This results in near 0-pct battery drain during overnight sleep.
+
+### 2. How to get the best experience out of replacement SSDs?
+
+With the exception MacBookPro14,3, the rest of the pack comes with an on-board SSD connection that only supports up to four lanes of PCIe Gen 2 (abbreviated as PCIe 2.0 X4). The practical read/write throughput limits are around 1500MB/s. Hence, 3rd-party SSDs with max read/write throughput around 2000MB/s (or above) are more than sufficient. Higher performance models will only drain your battery faster without added benefit. For and only for MacBook14,3, SSDs with max throughput around 3000MB/s (or above) are recommended.
+
+NVMe SSDs drain your battery in THREE ways: **during sleep**, **at idle** and **during read/write operations**.
+
+To reduce battery drain **during sleep**, read Q1 above. It is a generic solution, with or without ssdmEnabler installed. To reduce battery drain **at idle**, install ssdpmEnabler.
+
+To reduce battery drain **during read/write operations**, pick a SSD model that's power efficient by design. There is no other workaround. The short answer is to avoid any SSDs marketed as "high performance." The longer answer is to check out this [table](https://github.com/kvic-z/SsdPmEnabler/wiki/Confirmed-working-Mac-models). There is a high correlation between power consumption at idle (represented by idle current draw in the table) and during read/write operations. In general, a model with lower power consumption at idle with ssdpmEnabler installed also means lower power consumption during read/write operations.
+
+With above THREE areas covered, you'll have a better if not the best experience possible with a 3rd-party SSD. Much larger capacity. Significantly higher performance (than Apple originals). If you've picked the wrong SSD, don't panic. The other TWO may be sufficient to keep you in good shape. As a matter of fact, your SSDs spend majority of time at idle or asleep for most people.
