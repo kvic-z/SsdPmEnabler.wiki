@@ -33,6 +33,6 @@ What's a power efficient model? The short answer is to avoid any SSDs marketed a
 
 With above THREE situations covered, you'll have a better if not the best experience possible with a 3rd-party SSD. Much larger capacity. Significantly higher performance (than Apple originals). If you've picked the wrong SSD, don't panic. The other TWO may be sufficient to keep you in good shape. As a matter of fact, your SSDs spend majority of time at idle or asleep for most people.
 
-### 3. Why does ssdpmEnabler not support MacBookAir6,2 and MacBookPro11,1?
+### 3. Why are MacBookAir6,2 and MacBookPro11,1 not supported?
 
 With much user input, in particular lots of tests by [BoPI](https://forums.macrumors.com/members/bopl.1247538/), both Mac models cannot cope with 3rd-party NVMe SSDs in lower power modes. I believe the issue lies in Apple's firmware. The right combination of skills and hardware is scarce resource. As of today (in 2021), realistically it's not expected someone might be able to figure out a fix. So picking one of the more power efficient models out of box certainly helps mitigating battery drains.
