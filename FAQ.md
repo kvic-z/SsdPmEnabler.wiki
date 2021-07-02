@@ -21,7 +21,7 @@ sudo pmset -a standbydelaylow 1500
 
 ### 2. How to get the best experience out of replacement SSDs?
 
-With the exception MacBookPro14,3, the rest of the pack comes with an on-board SSD connection that only supports up to four lanes of PCIe Gen 2 (abbreviated as PCIe 2.0 X4). The practical read/write throughput limits are around 1500MB/s. Hence, 3rd-party SSDs with max read/write throughput around 2000MB/s (or above) are more than sufficient. Higher performance models will only drain your battery faster without added benefit. For and only for MacBook14,3, SSDs with max throughput around 3000MB/s (or above) are recommended.
+With the exception of MacBookPro11,4 and MacBookPro11,5, the rest of the pack comes with an on-board SSD connection that only supports up to four lanes of PCIe Gen 2 (abbreviated as PCIe 2.0 X4). The practical read/write throughput limits are around 1500MB/s. Hence, 3rd-party SSDs with max read/write throughput around 2000MB/s (or above) are more than sufficient. Higher performance models will only drain your battery faster without added benefit. For and only for MacBookPro11,4 and MacBookPro11,5, SSDs with max throughput around 3000MB/s (or above) are recommended.
 
 NVMe SSDs drain your battery in THREE situations: **during sleep**, **at idle** and **during read/write operations**.
 
