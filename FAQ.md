@@ -1,3 +1,8 @@
+* [How to reduce battery drain during sleep](#1-how-to-reduce-battery-drain-during-sleep)
+* [How to get the best experience out of replacement SSDs](#2-how-to-get-the-best-experience-out-of-replacement-ssds)
+* [Why are MacBookAir6,2 and MacBookPro11,1 not supported](#3-why-are-macbookair62-and-macbookpro111-not-supported)
+* [Is my Mac less secure with 'SIP disabled'](#4-is-my-mac-less-secure-with-sip-disabled)
+
 # Frequently Asked Questions
 
 This is a supplemental FAQ to ssdpmEnabler and using 3rd-party NVMe SSDs in Mac laptops.
