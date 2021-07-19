@@ -6,6 +6,7 @@ MacBookPro12,1  | Corsair Force MP510 1TB          |         |       | [irrvrsl]
 |               | "Dark Blue" Sabrent Rocket 1TB   | 0.02    | ~85%  | [vince22](https://forums.macrumors.com/members/vince22.852431/) | [#7969](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29417136) [**_#8051_**](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29438348) | 1 |
 |               | Seagate Barracuda 510 500GB      | 0.05    | 64%   | [herb2k](https://forums.macrumors.com/members/herb2k.1220358/)  | [#7958](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29414122) ||
 |               | Seagate Barracuda 510 1TB        | 0.05    | 64%   | [oryan_dunn](https://forums.macrumors.com/members/oryan_dunn.1248135/) | [#8115](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29468406) || 
+|               | SK Hynix P31 Gold 1TB            | 0.01    |       | [vince22](https://forums.macrumors.com/members/vince22.852431/) | [#9107](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-30105151) ||
 |               | WD SN550 1TB                     | 0.16    | 40%   | [kvic](https://forums.macrumors.com/members/kvic.989408/) | [#7942](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29402041) ||
 MacBookPro11,5  | ADATA XPG SX8200 Pro 1TB         | 0.12    | 50%   | [n1smo](https://forums.macrumors.com/members/n1smo.612079/) | [**_#8035_**](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29434017) ||
 |               | Corsair Force MP510 1TB          | 0.07    | 65%   | [Zeroix15](https://forums.macrumors.com/members/zeroix15.1275042/) | [#9057](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-30038956) | 5 |
@@ -23,6 +24,7 @@ MacBookPro11,2  | Inland Premium 1TB               | 0.02    | >82%  | [Earl Url
 MacBookAir7,2   | ADATA XPG SX8200 Pro 1TB         | 0.13    | 41%   | [fiftystorm](https://forums.macrumors.com/members/fiftystorm.1256531/) | [**_#8315_**](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29543449) ||
 |               | Crucial P2 1TB                   | 0.01    | 90%   | [fiftystorm](https://forums.macrumors.com/members/fiftystorm.1256531/) | [#8427](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29596233) | 4 |
 |               | "Dark Blue" Sabrent Rocket 1TB   | 0.07    | 59%   | [fiftystorm](https://forums.macrumors.com/members/fiftystorm.1256531/) | [#8372](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29566354) ||
+|               | WD Black SN750 1TB   |     |    | [LionyxML](https://github.com/LionyxML) | [#7](https://github.com/kvic-z/SsdPmEnabler/issues/7) ||
 
 List to be updated on an on-going basis as user reports come in.
 
