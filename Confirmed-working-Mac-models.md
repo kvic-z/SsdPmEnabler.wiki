@@ -22,7 +22,7 @@ MacBookPro11,3  | ADATA XPG SX8200 Pro 2TB         | 0.10    | 41%   | [Stratus 
 |               | WD SN550 1TB                     | 0.18    | 42%   | [manu3569](https://forums.macrumors.com/members/manu3569.1251878/) | [#8143](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29476258) ||
 MacBookPro11,2  | Inland Premium 1TB               | 0.02    | >82%  | [Earl Urley](https://forums.macrumors.com/members/earl-urley.932949/) | [#8084](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29456411) | 2 |
 |               | "Dark Blue" Sabrent Rocket 1TB   | 0.04    | 71%   | [le9508](https://forums.macrumors.com/members/le9508.890255/) | [#8088](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29457736) | 2 |
-MacBookPro11,1  | SK Hynix P31 Gold 1TB         | 0.06    |    | [ccstriker](https://forums.macrumors.com/members/ccstriker.1212672/) | [#10034](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-30732511) ||
+MacBookPro11,1  | SK Hynix P31 Gold 2TB         | 0.05    |    | [ccstriker](https://forums.macrumors.com/members/ccstriker.1212672/) | [**_#10060_**](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-30736946) |6|
 MacBookAir7,2   | ADATA XPG SX8200 Pro 1TB         | 0.13    | 41%   | [fiftystorm](https://forums.macrumors.com/members/fiftystorm.1256531/) | [**_#8315_**](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29543449) ||
 |               | Crucial P2 1TB                   | 0.01    | 90%   | [fiftystorm](https://forums.macrumors.com/members/fiftystorm.1256531/) | [#8427](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29596233) | 4 |
 |               | "Dark Blue" Sabrent Rocket 1TB   | 0.07    | 59%   | [fiftystorm](https://forums.macrumors.com/members/fiftystorm.1256531/) | [#8372](https://forums.macrumors.com/threads/upgrading-2013-2014-macbook-pro-ssd-to-m-2-nvme.2034976/post-29566354) ||
@@ -37,5 +37,7 @@ List to be updated on an on-going basis as user reports come in.
 <sup>3</sup>Phison E12S reference design with re-branded firmware version string RKT303.3<br>
 <sup>4</sup>This is the 'TLC NAND' version. As of May 2021, users reported new P2 sadly came with QLC NAND.<br>
 <sup>5</sup>Phison E12S reference design. The newer 'MP510B' (in its model name) variant.<br>
+<sup>6</sup>P31 is the first ever 3rd-party SSD that proves to work on MBP11,1 with ssdpmEnabler.<br>
+
 
 Note that MacBookPro11,1 and MacBookAir6,2 are not compatible with 3rd-party NVMe SSDs in lower power modes. Owners of these two models are not recommended to install ssdpmEnabler as it will result in crash.
